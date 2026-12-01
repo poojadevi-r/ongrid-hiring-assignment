@@ -162,6 +162,24 @@ The original assignment asks candidates to identify and resolve at least five is
 
 Original repository: [raj454raj/ongrid-hiring-assignment](https://github.com/raj454raj/ongrid-hiring-assignment)
 
+## Application Screenshots
+
+### 1. Expense Tracker Dashboard
+
+![Expense Tracker Dashboard](screenshots/expense-tracker-dashboard.png)
+
+### 2. Monthly Reports
+
+![Monthly Reports](screenshots/Reporting.png)
+
+### 3. Expense List
+
+![Expense List](screenshots/Expense-list.png)
+
+### 4. Restore Deleted Expenses
+
+![Restore Deleted Expenses](screenshots/Restore-List.png)
+
 ## Author
 
 **Pooja Devi**
